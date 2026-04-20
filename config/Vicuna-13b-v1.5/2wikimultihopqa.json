@@ -1,0 +1,24 @@
+{
+  "model_name_or_path": "vicuna-13b",
+  "method": "dhd2r",
+  "dataset": "2wikimultihopqa",
+  "data_path": "data/2wikimultihopqa",
+
+  "fewshot": 6,
+  "generate_max_length": 64,
+
+  "retriever": "BM25",
+  "es_index_name": "wiki",
+  "retrieve_topk": 4,
+
+  "hallucination_threshold": 0.70,
+  "hallucination_spike": 0.55,
+
+  "phi_rep": 0.40,
+  "theta_content": 0.60,
+  "phi_len": 14,
+  "phi_coh": 0.05,
+
+  "sentence_segmentation_tool": "spacy",
+  "sentence_embedding_model": "all-MiniLM-L6-v2"
+}

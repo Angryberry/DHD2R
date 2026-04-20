@@ -1,0 +1,24 @@
+{
+  "model_name_or_path": "llama2-13b-hf",
+  "method": "dhd2r",
+  "dataset": "iirc",
+  "data_path": "data/iirc",
+
+  "fewshot": 8,
+  "generate_max_length": 128,
+
+  "retriever": "BM25",
+  "es_index_name": "wiki",
+  "retrieve_topk": 4,
+
+  "hallucination_threshold": 1.00,
+  "hallucination_spike": 0.65,
+
+  "phi_rep": 0.40,
+  "theta_content": 0.60,
+  "phi_len": 14,
+  "phi_coh": 0.05,
+
+  "sentence_segmentation_tool": "spacy",
+  "sentence_embedding_model": "all-MiniLM-L6-v2"
+}

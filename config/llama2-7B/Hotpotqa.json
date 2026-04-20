@@ -1,0 +1,24 @@
+{
+  "model_name_or_path": "llama2-7b-hf",
+  "method": "dhd2r",
+  "dataset": "hotpotqa",
+  "data_path": "data/hotpotqa",
+
+  "fewshot": 8,
+  "generate_max_length": 100,
+
+  "retriever": "BM25",
+  "retrieval_corpus": "wiki",
+  "retrieve_topk": 4,
+
+  "tau_word": 0.80,
+  "tau_tok": 0.60,
+
+  "phi_rep": 0.45,
+  "theta_content": 0.55,
+  "phi_len": 12,
+  "phi_coh": 0.05,
+
+  "sentence_segmentation_tool": "spacy",
+  "sentence_embedding_model": "all-MiniLM-L6-v2"
+}
